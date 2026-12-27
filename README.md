@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
 | [0556-next-greater-element-iii](https://github.com/MDARQUM734/Interview_Questions/tree/master/0556-next-greater-element-iii) |
+| [0796-rotate-string](https://github.com/MDARQUM734/Interview_Questions/tree/master/0796-rotate-string) |
 | [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/MDARQUM734/Interview_Questions/tree/master/1189-maximum-number-of-balloons) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/MDARQUM734/Interview_Questions/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -117,4 +118,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/MDARQUM734/Interview_Questions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
