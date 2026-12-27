@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/MDARQUM734/Interview_Questions/tree/master/0152-maximum-product-subarray) |
+| [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
 | [3660-jump-game-ix](https://github.com/MDARQUM734/Interview_Questions/tree/master/3660-jump-game-ix) |
 ## Hash Table
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
 | [0556-next-greater-element-iii](https://github.com/MDARQUM734/Interview_Questions/tree/master/0556-next-greater-element-iii) |
+| [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/MDARQUM734/Interview_Questions/tree/master/1189-maximum-number-of-balloons) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/MDARQUM734/Interview_Questions/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3612-process-string-with-special-operations-i](https://github.com/MDARQUM734/Interview_Questions/tree/master/3612-process-string-with-special-operations-i) |
@@ -111,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/MDARQUM734/Interview_Questions/tree/master/1189-maximum-number-of-balloons) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
