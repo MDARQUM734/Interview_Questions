@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/MDARQUM734/Interview_Questions/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
 | [0152-maximum-product-subarray](https://github.com/MDARQUM734/Interview_Questions/tree/master/0152-maximum-product-subarray) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1861-rotating-the-box](https://github.com/MDARQUM734/Interview_Questions/tree/master/1861-rotating-the-box) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/MDARQUM734/Interview_Questions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/MDARQUM734/Interview_Questions/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -42,11 +43,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/MDARQUM734/Interview_Questions/tree/master/0152-maximum-product-subarray) |
 | [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3660-jump-game-ix](https://github.com/MDARQUM734/Interview_Questions/tree/master/3660-jump-game-ix) |
 ## Hash Table
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/MDARQUM734/Interview_Questions/tree/master/1189-maximum-number-of-balloons) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/MDARQUM734/Interview_Questions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/MDARQUM734/Interview_Questions/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/MDARQUM734/Interview_Questions/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/MDARQUM734/Interview_Questions/tree/master/0796-rotate-string) |
 | [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/MDARQUM734/Interview_Questions/tree/master/1189-maximum-number-of-balloons) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/MDARQUM734/Interview_Questions/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3612-process-string-with-special-operations-i](https://github.com/MDARQUM734/Interview_Questions/tree/master/3612-process-string-with-special-operations-i) |
 | [3838-weighted-word-mapping](https://github.com/MDARQUM734/Interview_Questions/tree/master/3838-weighted-word-mapping) |
@@ -80,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/MDARQUM734/Interview_Questions/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -116,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/MDARQUM734/Interview_Questions/tree/master/1189-maximum-number-of-balloons) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -124,4 +130,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/MDARQUM734/Interview_Questions/tree/master/0796-rotate-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
+## Bitmask
+|  |
+| ------- |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 <!---LeetCode Topics End-->
