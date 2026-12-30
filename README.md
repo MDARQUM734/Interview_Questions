@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0131-palindrome-partitioning](https://github.com/MDARQUM734/Interview_Questions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/MDARQUM734/Interview_Questions/tree/master/0152-maximum-product-subarray) |
 | [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/MDARQUM734/Interview_Questions/tree/master/0131-palindrome-partitioning) |
 | [0556-next-greater-element-iii](https://github.com/MDARQUM734/Interview_Questions/tree/master/0556-next-greater-element-iii) |
 | [0796-rotate-string](https://github.com/MDARQUM734/Interview_Questions/tree/master/0796-rotate-string) |
 | [1143-longest-common-subsequence](https://github.com/MDARQUM734/Interview_Questions/tree/master/1143-longest-common-subsequence) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/MDARQUM734/Interview_Questions/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/MDARQUM734/Interview_Questions/tree/master/0131-palindrome-partitioning) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Depth-First Search
 |  |
