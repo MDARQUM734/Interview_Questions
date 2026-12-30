@@ -1,22 +1,23 @@
 class Solution {
     public int maxScoreWords(String[] words, char[] letters, int[] score) {
         int freq[] = new int[26];
-        for(char ch : letters){
+        for(int i=0; i<letters.length; i++){
+            char ch = letters[i];
             freq[ch-'a']++;
         }
-        return helper(words,0,freq,score);
+        return helper(words,freq,0,score);
     }
-    public int helper(String words[],int idx,int freq[],int[] score){
-        if(idx == words.length) return 0;
-        int exclude = helper(words,idx+1,freq,score);
+    public int helper(String[] words,int freq[],int idx,int score[]){
+        if(words.length == idx) return 0;
+        int exclude = helper(words,freq,idx+1,score);
         String word = words[idx];
-        int nScore = 0;
-        int processedWord = 0;
         boolean poss = true;
+        int nScore = 0;
+        int temp = 0;
         for(int i=0; i<word.length(); i++){
             char ch = word.charAt(i);
             freq[ch-'a']--;
-            processedWord++;
+            temp++;
             nScore += score[ch-'a'];
             if(freq[ch-'a'] < 0){
                 poss = false;
@@ -25,9 +26,9 @@ class Solution {
         }
         int include = 0;
         if(poss){
-            include = nScore + helper(words,idx+1,freq,score);
+            include = nScore + helper(words,freq,idx+1,score);
         }
-        for(int i=0; i<processedWord; i++){
+        for(int i=0; i<temp; i++){
             char ch = word.charAt(i);
             freq[ch-'a']++;
         }
