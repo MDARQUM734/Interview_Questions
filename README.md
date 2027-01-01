@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/MDARQUM734/Interview_Questions/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/MDARQUM734/Interview_Questions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
 | [0152-maximum-product-subarray](https://github.com/MDARQUM734/Interview_Questions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MDARQUM734/Interview_Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/MDARQUM734/Interview_Questions/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/MDARQUM734/Interview_Questions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/MDARQUM734/Interview_Questions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/MDARQUM734/Interview_Questions/tree/master/0131-palindrome-partitioning) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/MDARQUM734/Interview_Questions/tree/master/0078-subsets) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Bitmask
 |  |
