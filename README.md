@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/MDARQUM734/Interview_Questions/tree/master/0061-rotate-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MDARQUM734/Interview_Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/MDARQUM734/Interview_Questions/tree/master/0283-move-zeroes) |
 | [0556-next-greater-element-iii](https://github.com/MDARQUM734/Interview_Questions/tree/master/0556-next-greater-element-iii) |
 | [1861-rotating-the-box](https://github.com/MDARQUM734/Interview_Questions/tree/master/1861-rotating-the-box) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/MDARQUM734/Interview_Questions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/MDARQUM734/Interview_Questions/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/MDARQUM734/Interview_Questions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MDARQUM734/Interview_Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/MDARQUM734/Interview_Questions/tree/master/0283-move-zeroes) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/MDARQUM734/Interview_Questions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1861-rotating-the-box](https://github.com/MDARQUM734/Interview_Questions/tree/master/1861-rotating-the-box) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/MDARQUM734/Interview_Questions/tree/master/2161-partition-array-according-to-given-pivot) |
